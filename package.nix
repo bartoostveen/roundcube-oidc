@@ -14,7 +14,7 @@ php.buildComposerProject2 (finalAttrs: {
       path: type: type == "regular" && builtins.match ".*(\\.php.*|composer\\.(json|lock))" path != null;
   };
 
-  vendorHash = "sha256-bRPmwZS6orMjsnW/yklcWUY2mA03gDYml9Iu4X6aRI0=";
+  vendorHash = "sha256-Kg0FXm8IAY2dj1nyMjySvEWbdpKucqO97FlJhVzmOMo=";
 
   installPhase = ''
     mkdir -p $out/plugins/roundcube_oidc
